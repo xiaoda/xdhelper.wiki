@@ -109,3 +109,54 @@
 * {Array}
 
 ## uniqArr(arr)
+数组元素去重
+### 参数
+* {Array} arr
+### 返回
+* {Array}
+
+## unionArr(...arrs)
+数组并集
+### 参数
+* {[Array]} arrs
+### 返回
+* {Array}
+
+## intersectArr(...arrs)
+数组交集
+### 参数
+* {[Array]} arrs
+### 返回
+* {Array}
+
+## sortArr（arr, order = 'asc')
+数组排序
+### 参数
+* {Array} arr
+* {String} order
+### 返回
+* {Array}
+
+## sortArrBy（arr, field, order = 'asc')
+数组根据元素属性排序
+### 参数
+* {Array} arr
+* {String} field
+* {String} order
+### 返回
+* {Array}
+
+## shuffleArr(arr)
+数组随机排序
+### 参数
+* {Array} arr
+### 返回
+* {Array}
+
+## getArrSample(arr, num = 1)
+随机获取数组元素
+### 参数
+* {Array} arr
+* {Number} num
+### 返回
+* {Array | Mixed}
