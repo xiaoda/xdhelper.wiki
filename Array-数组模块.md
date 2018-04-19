@@ -52,8 +52,60 @@
 ### 返回
 * {Array}
 
-## getArrFisrtItem(arr, num)
-获取数组第一个（前几个）元素
+## getArrFisrtItem(arr, num = 1)
+获取数组第一个（几个）元素
 ### 参数
 * {Array} arr
-* {Number}
+* {Number} num
+### 返回
+* {Array | Mixed}
+
+## getArrLastItem(arr, num = 1)
+获取数组最后一个（几个）元素
+### 参数
+* {Array} arr
+* {Number} num
+### 返回
+* {Array | Mixed}
+
+## getArrGreatestItem(arr, num = 1)
+获取数组最大的（几个）元素
+### 参数
+* {Array} arr
+* {Number} num
+### 返回
+* {Array | Mixed}
+
+## getArrLeastItem(arr, num = 1)
+获取数组最小的（几个）元素
+### 参数
+* {Array} arr
+* {Number} num
+### 返回
+* {Array | Mixed}
+
+## getArrGreatestItemBy(arr, num = 1)
+根据元素属性，获取数组最大的（几个）元素
+### 参数
+* {Array} arr
+* {Number} num
+### 返回
+* {Array | Mixed}
+
+## getArrLeastItemBy(arr, num = 1)
+根据元素属性，获取数组最小的（几个）元素
+### 参数
+* {Array} arr
+* {Number} num
+### 返回
+* {Array | Mixed}
+
+## getArrRepeatedItem(arr, times?)
+获取数组重复元素
+### 参数
+* {Array} arr
+* {Number | Function} times
+### 返回
+* {Array}
+
+## uniqArr(arr)
