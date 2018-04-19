@@ -21,7 +21,7 @@
 * {Array}
 
 ## countArrItem(arr, item)
-数组内项目计数
+数组元素计数
 ### 参数
 * {Array} arr
 * {Mixed} item
@@ -29,9 +29,31 @@
 * {Number}
 
 ## addArrUniqItem(arr, items)
-数组添加唯一项目
+数组添加唯一元素
 ### 参数
 * {Array} arr
 * {Array | Mixed} items
 ### 返回
 * {Array}
+
+## removeArrItem(arr, items)
+数组移除元素
+### 参数
+* {Array} arr
+* {Array | Mixed} items
+### 返回
+* {Array}
+
+## toggleArrItem(arr, items)
+数组切换元素
+### 参数
+* {Array} arr
+* {Array | Mixed} items
+### 返回
+* {Array}
+
+## getArrFisrtItem(arr, num)
+获取数组第一个（前几个）元素
+### 参数
+* {Array} arr
+* {Number}
