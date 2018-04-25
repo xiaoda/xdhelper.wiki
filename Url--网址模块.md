@@ -1,13 +1,13 @@
 ## buildQueryStr(queryObj)
 对象转为查询字符串
-### 参数
+### params
 * {Object} queryObj
-### 返回
+### return
 * {String}
 
 ## getQueryParam(url)
 查询字符串转为对象
-### 参数
+### params
 * {String} url
-### 返回
+### return
 * {Object}
