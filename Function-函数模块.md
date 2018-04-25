@@ -1,7 +1,7 @@
 ## safelyRun(func, ...args?)
 安全执行函数
-### 参数
+### params
 * {Function} func
 * {[Mixed]} args
-### 返回
+### return
 * {Mixed | Null}
