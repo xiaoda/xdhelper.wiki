@@ -23,6 +23,9 @@ Welcome to the xdhelper wiki!
 * shuffleArr
 * getArrSample
 
+## [Chain 链式操作模块](https://github.com/xiaoda/xdhelper/wiki/Chain-%E9%93%BE%E5%BC%8F%E6%93%8D%E4%BD%9C%E6%A8%A1%E5%9D%97)
+* chain
+
 ## [Device 设备类型模块](https://github.com/xiaoda/xdhelper/wiki/Device-%E8%AE%BE%E5%A4%87%E7%B1%BB%E5%9E%8B%E6%A8%A1%E5%9D%97)
 * getUserAgent
 * isMobile
