@@ -1,162 +1,162 @@
 ## isArrEmpty(arr)
 判断数组是否为空
-### 参数
+### params
 * {Array} arr
-### 返回
+### return
 * {Boolean}
 
 ## isArrEqual(arrA, arrB)
 判断两个数组内容（非地址）是否相同
-### 参数
+### params
 * {Array} arrA
 * {Array} arrB
-### 返回
+### return
 * {Boolean}
 
 ## cloneArr(arr)
 深度复制数组
-### 参数
+### params
 * {Array} arr
-### 返回
+### return
 * {Array}
 
 ## countArrItem(arr, item)
 数组元素计数
-### 参数
+### params
 * {Array} arr
 * {Mixed} item
-### 返回
+### return
 * {Number}
 
 ## addArrUniqItem(arr, items)
 数组添加唯一元素
-### 参数
+### params
 * {Array} arr
 * {Array | Mixed} items
-### 返回
+### return
 * {Array}
 
 ## removeArrItem(arr, items)
 数组移除元素
-### 参数
+### params
 * {Array} arr
 * {Array | Mixed} items
-### 返回
+### return
 * {Array}
 
 ## toggleArrItem(arr, items)
 数组切换元素
-### 参数
+### params
 * {Array} arr
 * {Array | Mixed} items
-### 返回
+### return
 * {Array}
 
 ## getArrFisrtItem(arr, num = 1)
 获取数组第一个（几个）元素
-### 参数
+### params
 * {Array} arr
 * {Number} num
-### 返回
+### return
 * {Array | Mixed}
 
 ## getArrLastItem(arr, num = 1)
 获取数组最后一个（几个）元素
-### 参数
+### params
 * {Array} arr
 * {Number} num
-### 返回
+### return
 * {Array | Mixed}
 
 ## getArrGreatestItem(arr, num = 1)
 获取数组最大的（几个）元素
-### 参数
+### params
 * {Array} arr
 * {Number} num
-### 返回
+### return
 * {Array | Mixed}
 
 ## getArrLeastItem(arr, num = 1)
 获取数组最小的（几个）元素
-### 参数
+### params
 * {Array} arr
 * {Number} num
-### 返回
+### return
 * {Array | Mixed}
 
 ## getArrGreatestItemBy(arr, num = 1)
 根据元素属性，获取数组最大的（几个）元素
-### 参数
+### params
 * {Array} arr
 * {Number} num
-### 返回
+### return
 * {Array | Mixed}
 
 ## getArrLeastItemBy(arr, num = 1)
 根据元素属性，获取数组最小的（几个）元素
-### 参数
+### params
 * {Array} arr
 * {Number} num
-### 返回
+### return
 * {Array | Mixed}
 
 ## getArrRepeatedItem(arr, times?)
 获取数组重复元素
-### 参数
+### params
 * {Array} arr
 * {Number | Function} times
-### 返回
+### return
 * {Array}
 
 ## uniqArr(arr)
 数组元素去重
-### 参数
+### params
 * {Array} arr
-### 返回
+### return
 * {Array}
 
 ## unionArr(...arrs)
 数组并集
-### 参数
+### params
 * {[Array]} arrs
-### 返回
+### return
 * {Array}
 
 ## intersectArr(...arrs)
 数组交集
-### 参数
+### params
 * {[Array]} arrs
-### 返回
+### return
 * {Array}
 
 ## sortArr（arr, order = 'asc')
 数组排序
-### 参数
+### params
 * {Array} arr
 * {String} order
-### 返回
+### return
 * {Array}
 
 ## sortArrBy（arr, field, order = 'asc')
 数组根据元素属性排序
-### 参数
+### params
 * {Array} arr
 * {String} field
 * {String} order
-### 返回
+### return
 * {Array}
 
 ## shuffleArr(arr)
 数组随机排序
-### 参数
+### params
 * {Array} arr
-### 返回
+### return
 * {Array}
 
 ## getArrSample(arr, num = 1)
 随机获取数组元素
-### 参数
+### params
 * {Array} arr
 * {Number} num
-### 返回
+### return
 * {Array | Mixed}
