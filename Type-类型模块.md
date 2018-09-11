@@ -5,6 +5,13 @@
 ### return
 * {String}
 
+## isBool(obj)
+判断变量是否布尔类型
+### params
+* {Mixed} obj
+### return
+* {Boolean}
+
 ## isStr(obj)
 判断变量是否字符串类型
 ### params
@@ -19,22 +26,8 @@
 ### return
 * {Boolean}
 
-## isArr(obj)
-判断变量是否数组类型
-### params
-* {Mixed} obj
-### return
-* {Boolean}
-
-## isObj(obj)
-判断变量是否对象类型
-### params
-* {Mixed} obj
-### return
-* {Boolean}
-
-## isFunc(obj)
-判断变量是否函数类型
+## isInfinity(obj)
+判断变量是否无穷大
 ### params
 * {Mixed} obj
 ### return
@@ -42,13 +35,6 @@
 
 ## isReg(obj)
 判断变量是否正则表达式类型
-### params
-* {Mixed} obj
-### return
-* {Boolean}
-
-## isBool(obj)
-判断变量是否布尔类型
 ### params
 * {Mixed} obj
 ### return
@@ -68,8 +54,43 @@
 ### return
 * {Boolean}
 
+## isObj(obj)
+判断变量是否对象类型
+### params
+* {Mixed} obj
+### return
+* {Boolean}
+
+## isArr(obj)
+判断变量是否数组类型
+### params
+* {Mixed} obj
+### return
+* {Boolean}
+
+## isFunc(obj)
+判断变量是否函数类型
+### params
+* {Mixed} obj
+### return
+* {Boolean}
+
+## isDef(obj)
+判断变量是否定义
+### params
+* {Mixed} obj
+### return
+* {Boolean}
+
 ## isUndef(obj)
 判断变量是否未定义
+### params
+* {Mixed} obj
+### return
+* {Boolean}
+
+## toBool(obj)
+变量转为布尔类型
 ### params
 * {Mixed} obj
 ### return
@@ -88,13 +109,6 @@
 * {Mixed} obj
 ### return
 * {Number}
-
-## toBool(obj)
-变量转为布尔类型
-### params
-* {Mixed} obj
-### return
-* {Boolean}
 
 ## objToArr(obj)
 对象转为数组类型
