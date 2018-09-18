@@ -43,7 +43,7 @@
 ### return
 * {Number}
 
-## mapEachObj(obj, callback)
+## mapObj(obj, callback)
 遍历对象并返回
 ### params
 * {Object} obj
