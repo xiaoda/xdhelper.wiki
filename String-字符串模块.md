@@ -41,3 +41,10 @@
 * {String} direction
 ### return
 * {String}
+
+## generateUniqId(prefix = '')
+生成随机ID
+### params
+* {String} prefix
+### return
+* {String}
