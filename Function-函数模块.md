@@ -5,3 +5,10 @@
 * {[Mixed]} args
 ### return
 * {Mixed | Null}
+
+## sleep(ms)
+暂停运行
+### params
+* {Number} ms
+### return
+* {Promise}
