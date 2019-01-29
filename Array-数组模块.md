@@ -166,3 +166,5 @@
 ### params
 * {Array} arr
 * {Function} callback
+### return
+* {Promise}
