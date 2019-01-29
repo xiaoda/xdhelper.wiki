@@ -160,3 +160,9 @@
 * {Number} num
 ### return
 * {Array | Mixed}
+
+## asyncForEach(arr, callback)
+异步forEach
+### params
+* {Array} arr
+* {Function} callback
